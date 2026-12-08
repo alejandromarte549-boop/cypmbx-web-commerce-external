@@ -1,0 +1,12 @@
+-- CYPMBX FASE 9 / ST-9-13 — IAM Permissions / Technical Seeds
+-- Canonical sources: 14_FASE_2H + 14A + 14B.
+-- Placement marker only.
+--
+-- Supabase applies migrations before common seeds during a rebuild from zero. The
+-- canonical CRM module and Business Units are materialized by common seed catalogs,
+-- so ST-9-13 technical data is maintained in:
+--   supabase/seeds/common/014_crm_iam_permissions_technical_seeds.sql
+--
+-- This migration intentionally creates no productive role assignments, browser grants,
+-- RLS policies, Private Broadcast configuration, provider setup, SLA/capacity thresholds,
+-- or post-sale timing values.
